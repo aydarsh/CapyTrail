@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.capy.trail'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ru.capy.trail'
+        minSdk 26
+        targetSdk 34
+        versionCode 9
+        versionName '1.4.3'
+    }
+}
